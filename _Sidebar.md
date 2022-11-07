@@ -3,13 +3,13 @@
   <ul>
     <li><a href="">👨‍👩‍👧‍👦 팀 소개</a></li>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%ED%8C%80-%EA%B7%9C%EC%B9%99">📏 팀 규칙</a></li>
-    <li><a href="https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552">🖥 Github 규칙</a></li>
+    <li><a href="">🖥 Github 규칙</a></li>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">⌨️ 코딩 컨벤션</a></li>
   </ul>
 
 <h2> 프로젝트 </h2>
   <ul>
-    <li><a href="https://boostcamp-gta.notion.site/a7ef45ea24dd4c71b94e2eaa6de2b757">🛠 기술 스택</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🛠 기술 스택</a></li>
     <li><a href="">📑 Feature List</a></li>
     <li><a href="">🎨 Layout Design</a></li>
   </ul>
