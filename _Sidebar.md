@@ -2,9 +2,9 @@
 <h2> Team GTA </h2>
   <ul>
     <li><a href="">👨‍👩‍👧‍👦 팀 소개</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%ED%8C%80-%EA%B7%9C%EC%B9%99">📏 팀 규칙</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-github-%EA%B7%9C%EC%B9%99">🖥 Github 규칙</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">⌨️ 코딩 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%93%8F-%ED%8C%80-%EA%B7%9C%EC%B9%99">📏 팀 규칙</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%96%A5-Github-%EA%B7%9C%EC%B9%99">🖥 Github 규칙</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%E2%8C%A8%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">⌨️ 코딩 컨벤션</a></li>
   </ul>
 
 <h2> 프로젝트 </h2>
