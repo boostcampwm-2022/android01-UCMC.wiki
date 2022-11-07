@@ -19,7 +19,8 @@
 
 ## [🖥 Github 규칙](https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552)
 
-#### Commit Convention
+### Commit Convention
+**형식 : "유형 : #이슈번호 제목"**
 - `feat` 기능 추가, 삭제, 변경 (코드 수정 발생)
 - `fix` 버그를 고친 경우 (코드 수정 발생)
 - `build` 빌드 관련 파일 수정 (코드 수정 없음)
@@ -31,7 +32,7 @@
 - `rename` 패키지 이동, 클래스 & 오브젝트 이름 변경
 - `chore` 패키지 배포 설정 변경, 자잘한 수정 등 (코드 수정 없음)
 
-#### Pull Request
+### Pull Request
 ##### PR 당사자
 - PR 보내기 전, sandbox 브랜치를 사용하여 기능 테스트 및 conflict 확인
 - Approve 3개 받은 경우 merge
@@ -44,7 +45,8 @@
   - `./gredlew ktlint`
 
 
-# 프로젝트
+
+## 프로젝트
 
 ### [기술 스택]()
 #### [기능적 요구사항 명세서]()
@@ -54,9 +56,7 @@
 
 
 
-
-
-# 회의록 & 회고록
+## 회의록 & 회고록
 
 ## 주간 스프린트 계획서
 ## 주간 회의록
