@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki">🚗 니차내차 🚗</a></h1>
-<h2> Team GTA </h2>
+<h2> 👊 Team GTA </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EC%86%8C%EA%B0%9C">👨‍👩‍👧‍👦 팀 소개</a></li>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%93%8F-%ED%8C%80-%EA%B7%9C%EC%B9%99">📏 팀 규칙</a></li>
@@ -7,7 +7,7 @@
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%E2%8C%A8%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">⌨️ 코딩 컨벤션</a></li>
   </ul>
 
-<h2> 프로젝트 </h2>
+<h2> 📋 프로젝트 </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🛠 기술 스택</a></li>
     <li><a href="">📑 Use Case 분석</a></li>
@@ -15,7 +15,7 @@
     <li><a href="https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1">🎨 Layout Design</a></li>
   </ul>
 
-<h2>회의록 & 회고록</h2>
+<h2> 📝 회의록 & 회고록 </h2>
   <ul>
     <li><a href="">1주차</a></li>
     <li><a href="">2주차</a></li>
@@ -25,7 +25,7 @@
     <li><a href="">6주차</a></li>
   </ul>
 
-<h2>피어세션 자료</h2>
+<h2> 👥 피어세션 자료 </h2>
   <ul>
     <li><a href="">1주차</a></li>
     <li><a href="">2주차</a></li>
@@ -35,7 +35,7 @@
     <li><a href="">6주차</a></li>
   </ul>
 
-<h2>발표 자료</h2>
+<h2> 📽 발표 자료 </h2>
   <ul>
     <li><a href="">기획 발표</a></li>
     <li><a href="">2주차 데모</a></li>
