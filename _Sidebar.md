@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki">🚗 니차내차 🚗</a></h1>
-<h2> GTA </h2>
+<h2> Team GTA </h2>
   <ul>
     <li><a href="">👨‍👩‍👧‍👦 팀 소개</a></li>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%ED%8C%80-%EA%B7%9C%EC%B9%99">📏 팀 규칙</a></li>
