@@ -16,40 +16,31 @@
   </ul>
 
 <h2>회의록 & 회고록</h2>
-    <details>
-    <summary>
-      주간 스프린트 계획서
-    </summary>
-    <ul>
-      <li><a href="">2주차 스프린트 계획서</a></li>
-      <li><a href="">3주차 스프린트 계획서</a></li>
-      <li><a href="">4주차 스프린트 계획서</a></li>
-      <li><a href="">5주차 스프린트 계획서</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>
-      주간 회의록
-    </summary>
-    <ul>
-      <li><a href="">1주차 주간 회의록</a></li>
-      <li><a href="">2주차 주간 회의록</a></li>
-      <li><a href="">3주차 주간 회의록</a></li>
-      <li><a href="">4주차 주간 회의록</a></li>
-      <li><a href="">5주차 주간 회의록</a></li>
-      <li><a href="">6주차 주간 회의록</a></li>
-    </ul>
-  </details>
-  <details>
-    <summary>
-      회고록
-    </summary>
-    <ul>
-      <li><a href="">1주차 회고록</a></li>
-      <li><a href="">2주차 회고록</a></li>
-      <li><a href="">3주차 회고록</a></li>
-      <li><a href="">4주차 회고록</a></li>
-      <li><a href="">5주차 회고록</a></li>
-      <li><a href="">6주차 회고록</a></li>
-    </ul>
-  </details>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+
+<h2>피어세션 자료</h2>
+  <ul>
+    <li><a href="">1주차</a></li>
+    <li><a href="">2주차</a></li>
+    <li><a href="">3주차</a></li>
+    <li><a href="">4주차</a></li>
+    <li><a href="">5주차</a></li>
+    <li><a href="">6주차</a></li>
+  </ul>
+
+<h2>발표 자료</h2>
+  <ul>
+    <li><a href="">기획 발표</a></li>
+    <li><a href="">2주차 데모</a></li>
+    <li><a href="">3주차 데모</a></li>
+    <li><a href="">4주차 데모</a></li>
+    <li><a href="">5주차 데모</a></li>
+    <li><a href="">최종 발표</a></li>
+  </ul>
