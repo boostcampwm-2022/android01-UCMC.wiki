@@ -2,8 +2,8 @@
 <h2> GTA </h2>
   <ul>
     <li><a href="">👨‍👩‍👧‍👦 팀 소개</a></li>
-    <li><a href="">😝 팀 규칙</a></li>
-    <li><a href="">🧐 팀 컨벤션</a></li>
+    <li><a href="">📏 팀 규칙</a></li>
+    <li><a href="">📖 팀 컨벤션</a></li>
   </ul>
 
 <h2> 프로젝트 </h2>
