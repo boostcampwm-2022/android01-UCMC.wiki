@@ -8,8 +8,23 @@
 
 
 [👨‍👩‍👧‍👦 팀 소개](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+
+## 📏 팀 규칙
+### 시간 관리
+
+- 작업 코어타임 10:00 ~ 19:00
+    - 점심, 마스터 클래스 등 예외 사항 존재
+- 커뮤니케이션 타임 ~ 22:00 (월 ~ 목)
+    - 업무와 관련된 연락이 가능한 시간
+    - 즉시 확인이 어렵더라도, 팀 단위의 의사소통이 이루어질 수 있는 최대 한계 시간
+- 이후에는 개인적인 일과 마무리
+    - 업무와 유관한 일로 타인에게 간섭하지 말 것 (22:00 ~ 10:00)
+    - 주말에 업무 연락 절대 금지 (주말에 보내고 싶으면 월요일 10시로 예약 메세지)
+
 [📏 팀 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+
 [🖥 Github 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+
 [⌨️ 코딩 컨벤션](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
 
 ## 기획
