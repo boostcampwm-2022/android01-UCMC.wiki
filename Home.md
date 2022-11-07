@@ -33,9 +33,17 @@
 - `rename` 패키지 이동, 클래스 & 오브젝트 이름 변경
 - `chore` 패키지 배포 설정 변경, 자잘한 수정 등 (코드 수정 없음)
 
+#### Pull Request
+##### PR 당사자
+- PR 보내기 전, sandbox 브랜치를 사용하여 기능 테스트 및 conflict 확인
+- Approve 3개 받은 경우 merge
+##### PR 보낸 사람 외
+- 최소 2개 이상 코멘트 남기기
+- 이상 없을 시 Approve Label 추가
 
-### ⌨️ 코딩 컨벤션
-[⌨️ 코딩 컨벤션](https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30)
+### [⌨️ 코딩 컨벤션](https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30)
+- push 전 의무적으로 ktlint 검사 시행
+  - `./gredlew ktlint`
 
 
 # 프로젝트
