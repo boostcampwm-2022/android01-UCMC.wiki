@@ -1,6 +1,5 @@
 ## Commit Convention
 **형식 : "유형 : #이슈번호 제목"**
-
 - `feat` 기능 추가, 삭제, 변경 (코드 수정 발생)
 - `fix` 버그를 고친 경우 (코드 수정 발생)
 - `build` 빌드 관련 파일 수정 (코드 수정 없음)
@@ -11,6 +10,9 @@
 - `docs` 문서 추가, 삭제 변경 (코드 수정 없음)
 - `rename` 패키지 이동, 클래스 & 오브젝트 이름 변경
 - `chore` 패키지 배포 설정 변경, 자잘한 수정 등 (코드 수정 없음)
+
+설명이 필요한 경우 상세 설명에 작성
+
 
 ## Issue Making 규칙
 - 담당자, 진행상황, 종류 총 3가지 레벨을 꼭 설정!
@@ -29,3 +31,31 @@
 - **PR 보낸 사람 외**
   - 최소 2개 이상 코멘트 남기기
   - 이상 없을 시 Approve Label 추가
+
+## Github Label
+| 진행 상황 | 설명 |
+| --- | --- |
+| To Do | 처리해야 하는 이슈 |
+| In Progress | 현재 처리 중인 이슈 |
+| Pending | 보류 중인 이슈 |
+| Reviewing | 리뷰 중인 이슈 |
+| Done | 처리된 이슈 |
+
+| 라벨 이름 | 설명 | 라벨 이름 | 설명 |
+| --- | --- | --- | --- |
+| Feature | 기능 개발 | Refactor | 리팩토링 |
+| Design | 디자인 & 리소스 변경 | Test | 테스트 코드 수정 |
+| Question | 논의 / 질문 | Deploy | CI / CD 관련 수정 |
+| Fix | 버그 수정 | Style | 형식, 주석 수정 |
+| Setting | 안드로이드 외 환경 설정 | Chore | 그 외의 것들 |
+| Docs | 문서 수정 |  |  |
+
+
+## Git Flow
+- `main` 개발이 완료된 기능을 유지 및 병합
+- `develop` main 브랜치에 새로운 기능을 추가하기 위한 브랜치
+- `feature` develop을 기능별로 나누어 개발하기 위한 브랜치
+    - feature 브랜치 이름은 issue labeling된 이슈 번호를 따 작성
+- `hotfix` feature 브랜치 merge 이후 bug가 발견될 때 오류 수정을 위한 브랜치
+    - hotfix 브랜치 이름은 feature 브랜치 이름을 사용
+- `sandbox` develop 브랜치에 PR을 보내기 전 확인을 위한 브랜치
