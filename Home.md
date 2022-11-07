@@ -58,9 +58,33 @@
 
 ## 회의록 & 회고록
 
-## 주간 스프린트 계획서
-## 주간 회의록
-## 회고록
+<details>
+    <summary>주간 스프린트 계획서</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+
+week1 주간 스프린트 계획서
+
+</details>
+
+<details>
+    <summary>주간 회의록</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+
+week1 주간 회의록
+
+</details>
+
+<details>
+    <summary>회고록</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+
+week1 주간 회의록
+
+</details>
+
 
 
 
