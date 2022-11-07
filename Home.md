@@ -48,6 +48,17 @@
 
 ## 프로젝트
 
+#### 🌳 개발 환경
+<img src="https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio" >
+<img src="https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android" >
+<img src="https://img.shields.io/badge/Kotlin-1.7.1-orange?logo=Kotlin" >
+
+- **Single** **Activity** (무조건)
+- MVVM, Repository Pattern
+- Minimum SDK : 23
+- target SDK : 33
+- Gradle : 코틀린 스크립트
+
 #### [🛠 기술 스택](https://boostcamp-gta.notion.site/a7ef45ea24dd4c71b94e2eaa6de2b757)
 #### [기능적 요구사항 명세서]()
 #### [비기능적 요구사항 명세서]()
@@ -87,16 +98,7 @@ week1 주간 회의록
 
 
 
-### 🌳 개발 환경
-<img src="https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio" >
-<img src="https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android" >
-<img src="https://img.shields.io/badge/Kotlin-1.7.1-orange?logo=Kotlin" >
 
-- **Single** **Activity** (무조건)
-- MVVM, Repository Pattern
-- Minimum SDK : 23
-- target SDK : 33
-- Gradle : 코틀린 스크립트
 
 
 
