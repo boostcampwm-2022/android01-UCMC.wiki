@@ -63,7 +63,7 @@
 #### [기능적 요구사항 명세서]()
 #### [비기능적 요구사항 명세서]()
 #### [📑 기술 Feature 리스트]()
-#### [🎨 디자인 명세서]()
+#### [🎨 디자인 명세서](https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1)
 
 
 ## 회의록 & 회고록
