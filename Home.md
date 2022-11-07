@@ -1,6 +1,4 @@
-## GTA
-
-### 👨‍👨‍👧‍👦 Members
+## 👨‍👨‍👧‍👦 Members
 
 - `GTA`
 
@@ -10,7 +8,7 @@
 
 
 
-### [📏 팀 규칙](https://boostcamp-gta.notion.site/862cb320bdaf44d883e7332d317dd228)
+## [📏 팀 규칙](https://boostcamp-gta.notion.site/862cb320bdaf44d883e7332d317dd228)
 #### 시간 관리
 - 작업 코어타임 10:00 ~ 19:00
 - 커뮤니케이션 타임 ~ 22:00 (월 ~ 목)
@@ -19,7 +17,7 @@
 - Slack 내 해당 메시지 확인 시 이모지 남기기
 
 
-### [🖥 Github 규칙](https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552)
+## [🖥 Github 규칙](https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552)
 
 #### Commit Convention
 - `feat` 기능 추가, 삭제, 변경 (코드 수정 발생)
@@ -41,7 +39,7 @@
 - 최소 2개 이상 코멘트 남기기
 - 이상 없을 시 Approve Label 추가
 
-### [⌨️ 코딩 컨벤션](https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30)
+## [⌨️ 코딩 컨벤션](https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30)
 - push 전 의무적으로 ktlint 검사 시행
   - `./gredlew ktlint`
 
