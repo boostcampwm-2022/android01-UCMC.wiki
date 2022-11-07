@@ -2,14 +2,14 @@
 <h2> GTA </h2>
   <ul>
     <li><a href="">👨‍👩‍👧‍👦 팀 소개</a></li>
-    <li><a href="">📏 팀 규칙</a></li>
-    <li><a href="">🖥 Github 규칙</a></li>
-    <li><a href="">⌨️ 코딩 컨벤션</a></li>
+    <li><a href="https://boostcamp-gta.notion.site/862cb320bdaf44d883e7332d317dd228">📏 팀 규칙</a></li>
+    <li><a href="https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552">🖥 Github 규칙</a></li>
+    <li><a href="https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30">⌨️ 코딩 컨벤션</a></li>
   </ul>
 
 <h2> 프로젝트 </h2>
   <ul>
-    <li><a href="">🛠 기술 스택</a></li>
+    <li><a href="https://boostcamp-gta.notion.site/a7ef45ea24dd4c71b94e2eaa6de2b757">🛠 기술 스택</a></li>
     <li><a href="">📑 Feature List</a></li>
     <li><a href="">🎨 Layout Design</a></li>
   </ul>
