@@ -22,6 +22,9 @@
 
 [세부사항](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
 
+### 📣 개발 룰
+[Github 브랜치 전략]()
+[코드 & 커밋 메세지 컨벤션]()
 ## 🖥 Github 규칙
 ### Git Flow
 - `main` 개발이 완료된 기능을 유지 및 병합
@@ -55,9 +58,7 @@
 [비기능적 요구사항 명세서]()
 [기술 Feature 리스트]()
 [디자인 명세서]()
-### 📣 개발 룰
-[Github 브랜치 전략]()
-[코드 & 커밋 메세지 컨벤션]()
+
 ### 🌳 개발 환경
 https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android https://img.shields.io/badge/Kotlin-1.7.1-orange?logo=Kotlin
 
