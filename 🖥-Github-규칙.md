@@ -1,3 +1,13 @@
+## Git Flow
+- `main` 개발이 완료된 기능을 유지 및 병합
+- `develop` main 브랜치에 새로운 기능을 추가하기 위한 브랜치
+- `feature` develop을 기능별로 나누어 개발하기 위한 브랜치
+    - feature 브랜치 이름은 issue labeling된 이슈 번호를 따 작성
+- `hotfix` feature 브랜치 merge 이후 bug가 발견될 때 오류 수정을 위한 브랜치
+    - hotfix 브랜치 이름은 feature 브랜치 이름을 사용
+- `sandbox` develop 브랜치에 PR을 보내기 전 확인을 위한 브랜치
+
+
 ## Github Label
 | 진행 상황 | 설명 |
 | --- | --- |
@@ -15,16 +25,6 @@
 | Fix | 버그 수정 | Style | 형식, 주석 수정 |
 | Setting | 안드로이드 외 환경 설정 | Chore | 그 외의 것들 |
 | Docs | 문서 수정 |  |  |
-
-
-## Git Flow
-- `main` 개발이 완료된 기능을 유지 및 병합
-- `develop` main 브랜치에 새로운 기능을 추가하기 위한 브랜치
-- `feature` develop을 기능별로 나누어 개발하기 위한 브랜치
-    - feature 브랜치 이름은 issue labeling된 이슈 번호를 따 작성
-- `hotfix` feature 브랜치 merge 이후 bug가 발견될 때 오류 수정을 위한 브랜치
-    - hotfix 브랜치 이름은 feature 브랜치 이름을 사용
-- `sandbox` develop 브랜치에 PR을 보내기 전 확인을 위한 브랜치
 
 
 ## Commit Convention
