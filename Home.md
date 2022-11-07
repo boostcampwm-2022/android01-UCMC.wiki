@@ -40,7 +40,7 @@
 - 최소 2개 이상 코멘트 남기기
 - 이상 없을 시 Approve Label 추가
 
-## [⌨️ 코딩 컨벤션](https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30)
+## [⌨️ 코딩 컨벤션](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%E2%8C%A8%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - push 전 의무적으로 ktlint 검사 시행
   - `./gredlew ktlint`
 
