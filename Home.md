@@ -46,7 +46,7 @@
 
 [세부사항](https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552)
 
-[⌨️ 코딩 컨벤션](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+[⌨️ 코딩 컨벤션](https://boostcamp-gta.notion.site/Coding-Convention-b9273997b47d45f7bea8dc1be54cad30)
 
 ## 기획
 ### 📜 기획서
