@@ -10,7 +10,8 @@
 <h2> 프로젝트 </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🛠 기술 스택</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%EA%B8%B0%EC%88%A0-feature-%EB%A6%AC%EC%8A%A4%ED%8A%B8">📑 Feature List</a></li>
+    <li><a href="">📑 Use Case 분석</a></li>
+    <li><a href="https://boostcamp-gta.notion.site/9b6e5d37c2ae420285076813b5fa055b?v=09efacb38ab24c498bac6912f0d1b3d3">📑 BackLog</a></li>
     <li><a href="https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1">🎨 Layout Design</a></li>
   </ul>
 
