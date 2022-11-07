@@ -11,7 +11,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🛠 기술 스택</a></li>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%EA%B8%B0%EC%88%A0-feature-%EB%A6%AC%EC%8A%A4%ED%8A%B8">📑 Feature List</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/#-%EB%94%94%EC%9E%90%EC%9D%B8-%EB%AA%85%EC%84%B8%EC%84%9C">🎨 Layout Design</a></li>
+    <li><a href="https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1">🎨 Layout Design</a></li>
   </ul>
 
 <h2>회의록 & 회고록</h2>
