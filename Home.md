@@ -88,16 +88,23 @@ week1 주간 회의록
 
 
 ### 🌳 개발 환경
-https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio 
-https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android 
-https://img.shields.io/badge/Kotlin-1.7.1-orange?logo=Kotlin
+<img src="https://img.shields.io/badge/AndroidStudio-Arctic%20Fox%202020.3.1%20Patch3-green?logo=AndroidStudio" >
+<img src="https://img.shields.io/badge/Android-Android%20Marshmallow%20(API23)-lightgreen?logo=Android" >
+<img src="https://img.shields.io/badge/Kotlin-1.7.1-orange?logo=Kotlin" >
 
-https://img.shields.io/badge/macOS-12.0.1-white?logo=macOS https://img.shields.io/badge/Windows-10-blue?logo=Windows
+- **Single** **Activity** (무조건)
+- MVVM, Repository Pattern
+- Minimum SDK : 23
+- target SDK : 33
+- Gradle : 코틀린 스크립트
 
-[기술 조사]()
+
+
+
+### [기술 조사]()
 기술 조사
 
-## ⛳ 그라운드 롤
+@## ⛳ 그라운드 롤
 [그라운드 룰]()
 
 
