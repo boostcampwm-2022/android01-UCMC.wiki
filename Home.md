@@ -6,6 +6,12 @@
 | :-----: | :-----: | :-----: | :-----: |
 | K006 | K034| K053| K058 |
 
+
+[👨‍👩‍👧‍👦 팀 소개](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+[📏 팀 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+[🖥 Github 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+[⌨️ 코딩 컨벤션](https://github.com/boostcampwm-2022/android01-UCMC/wiki/)
+
 ## 기획
 ### 📜 기획서
 [기능적 요구사항 명세서]()
