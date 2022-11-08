@@ -27,12 +27,10 @@
 
 <h2> 👥 피어세션 자료 </h2>
   <ul>
-    <li><a href="">1주차</a></li>
     <li><a href="">2주차</a></li>
     <li><a href="">3주차</a></li>
     <li><a href="">4주차</a></li>
     <li><a href="">5주차</a></li>
-    <li><a href="">6주차</a></li>
   </ul>
 
 <h2> 📽 발표 자료 </h2>
