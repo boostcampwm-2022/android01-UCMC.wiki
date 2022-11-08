@@ -10,7 +10,7 @@
 ## 프로젝트
 
 #### 🌳 개발 환경
-<img src="https://img.shields.io/badge/AndroidStudio-Arctic Fox 2020.3.1 Patch3-green?logo=AndroidStudio" >
+<img src="https://img.shields.io/badge/Android Studio-Arctic Fox 2020.3.1 Patch3-green?logo=AndroidStudio" >
 <img src="https://img.shields.io/badge/Android-Android Marshmallow (API23)-lightgreen?logo=Android" >
 <img src="https://img.shields.io/badge/Kotlin-1.7.1-orange?logo=Kotlin" >
 
