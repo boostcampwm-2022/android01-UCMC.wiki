@@ -46,23 +46,6 @@
 
 
 
-## 프로젝트
-
-#### 🌳 개발 환경
-- Minimum SDK : 23
-- target SDK : 33
-- Gradle : 코틀린 스크립트
-
-#### [🛠 기술 스택](https://boostcamp-gta.notion.site/a7ef45ea24dd4c71b94e2eaa6de2b757)
-#### [기능적 요구사항 명세서]()
-#### [비기능적 요구사항 명세서]()
-#### [📑 기술 Feature 리스트]()
-#### [🎨 디자인 명세서](https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1)
-
-
-## 회의록 & 회고록
-
-
 ### [기술 조사]()
 기술 조사
 
