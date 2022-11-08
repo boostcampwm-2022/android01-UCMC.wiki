@@ -62,64 +62,10 @@
 
 ## 회의록 & 회고록
 
-<details>
-    <summary>데일리 스크럼</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-week1 주간 스프린트 계획서
-
-</details>
-
-<details>
-    <summary>주간 스프린트 계획서(Day1)</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-week1 주간 스프린트 계획서
-
-</details>
-
-<details>
-    <summary>피어 세션 기술 문서(Day4)</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-week1 주간 스프린트 계획서
-
-</details>
-
-<details>
-    <summary>주간 회의록</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-week1 주간 회의록
-
-</details>
-
-<details>
-    <summary>회고록(팀/개인)(day5)</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-week1 주간 회의록
-
-</details>
-
-
-
-
-
-
-
-
 
 ### [기술 조사]()
 기술 조사
 
-@## ⛳ 그라운드 롤
-[그라운드 룰]()
 
 
 ✨스크럼 기록 / 스프린트 계획 / 주간 회고
