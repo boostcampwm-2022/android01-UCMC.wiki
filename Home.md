@@ -6,6 +6,10 @@
 | :-----: | :-----: | :-----: | :-----: |
 | K006 | K034 | K053 | K058 |
 
+## 📑 Project
+
+#### 🚖 YCMC - Your Car, My Car
+개인 간 차량공유 플랫폼, 니차내차
 
 
 ## [📏 팀 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%93%8F-%ED%8C%80-%EA%B7%9C%EC%B9%99)
@@ -44,11 +48,3 @@
 - push 전 의무적으로 ktlint 검사 시행
   - `./gredlew ktlint`
 
-
-
-### [기술 조사]()
-기술 조사
-
-
-
-✨스크럼 기록 / 스프린트 계획 / 주간 회고
