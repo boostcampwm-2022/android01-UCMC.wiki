@@ -45,14 +45,19 @@
 | Reviewing | 리뷰 중인 이슈 |
 | Done | 처리된 이슈 |
 
-| 라벨 이름 | 설명 | 라벨 이름 | 설명 |
-| --- | --- | --- | --- |
-| Feature | 기능 개발 | Refactor | 리팩토링 |
-| Design | 디자인 & 리소스 변경 | Test | 테스트 코드 수정 |
-| Question | 논의 / 질문 | Deploy | CI / CD 관련 수정 |
-| Fix | 버그 수정 | Style | 형식, 주석 수정 |
-| Setting | 안드로이드 외 환경 설정 | Chore | 그 외의 것들 |
-| Docs | 문서 수정 |  |  |
+| 성격 | 설명 |
+| --- | --- |
+| Feature | 기능 개발 |
+| Design | 디자인 & 리소스 변경 |
+| Question | 논의 / 질문 | Deploy |
+| Fix | 버그 수정 |
+| Setting | 안드로이드 외 환경 설정 |
+| Docs | 문서 수정 |
+| Refactor | 리팩토링 |
+| Test | 테스트 코드 수정 |
+| Deploy | CI / CD 관련 수정 |
+| Style | 형식, 주석 수정 |
+| Chore | 그 외의 것들 |
 
 
 ## Pull Request
