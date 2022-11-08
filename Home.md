@@ -17,7 +17,7 @@
 - Slack 내 해당 메시지 확인 시 이모지 남기기
 
 
-## [🖥 Github 규칙](https://boostcamp-gta.notion.site/Github-Convention-18418b33ae874f83a660dacb91216552)
+## [🖥 Github 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%96%A5-Github-%EA%B7%9C%EC%B9%99)
 
 ### Commit Convention
 **형식 : "유형 : #이슈번호 제목"**
