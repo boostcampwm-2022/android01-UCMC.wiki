@@ -17,12 +17,12 @@
 
 <h2> 📝 회의록 & 회고록 </h2>
   <ul>
-    <li><a href="">1주차</a></li>
-    <li><a href="">2주차</a></li>
-    <li><a href="">3주차</a></li>
-    <li><a href="">4주차</a></li>
-    <li><a href="">5주차</a></li>
-    <li><a href="">6주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D">4주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D">5주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D">6주차</a></li>
   </ul>
 
 <h2> 👥 피어세션 자료 </h2>
