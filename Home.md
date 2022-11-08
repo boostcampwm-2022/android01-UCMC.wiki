@@ -8,7 +8,7 @@
 
 
 
-## [📏 팀 규칙](https://boostcamp-gta.notion.site/862cb320bdaf44d883e7332d317dd228)
+## [📏 팀 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%93%8F-%ED%8C%80-%EA%B7%9C%EC%B9%99)
 #### 시간 관리
 - 작업 코어타임 10:00 ~ 19:00
 - 커뮤니케이션 타임 ~ 22:00 (월 ~ 목)
