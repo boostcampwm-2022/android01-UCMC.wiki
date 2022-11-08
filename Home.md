@@ -11,11 +11,6 @@
 #### 🚖 YCMC - Your Car, My Car
 개인 간 차량공유 플랫폼, 니차내차
 
-<li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🛠 기술 스택</a></li>
-<li><a href="https://boostcamp-gta.notion.site/Use-Case-b109e202660143a1996feda52e7091f2">📑 Use Case 분석</a></li>
-<li><a href="https://docs.google.com/spreadsheets/d/16h-Oo3Jipf8RSQR4VXjbc8qd1tMKM3RKeElKmc8UgYA/edit#gid=1319941389">📑 BackLog</a></li>
-<li><a href="https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1">🎨 Layout Design</a></li>
-
 
 ## [📏 팀 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%93%8F-%ED%8C%80-%EA%B7%9C%EC%B9%99)
 #### 시간 관리
