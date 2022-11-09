@@ -8,7 +8,7 @@
 
 ## 📋 Project
 
-#### 🚖 YCMC - Your Car, My Car
+#### 🚖 UCMC - Your Car, My Car
 개인 간 차량공유 플랫폼, 니차내차
 
 
