@@ -5,7 +5,6 @@
     - feature 브랜치 이름은 issue labeling된 이슈 번호를 따 작성
 - `hotfix` feature 브랜치 merge 이후 bug가 발견될 때 오류 수정을 위한 브랜치
     - hotfix 브랜치 이름은 feature 브랜치 이름을 사용
-- `sandbox` develop 브랜치에 PR을 보내기 전 확인을 위한 브랜치
 
 
 ## Commit Convention
