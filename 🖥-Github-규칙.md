@@ -72,6 +72,7 @@
 - **PR 당사자**
   - PR 보내기 전, sandbox 브랜치를 사용하여 기능 테스트 및 conflict 확인
   - PR 템플릿에 맞춰서 작성
+  - 팀원 3명을 Reviewer에 등록
   - Approve 3개 받은 경우 merge
 
 - **PR 보낸 사람 외**
