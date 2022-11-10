@@ -6,9 +6,11 @@
 - `hotfix` feature 브랜치 merge 이후 bug가 발견될 때 오류 수정을 위한 브랜치
     - hotfix 브랜치 이름은 feature 브랜치 이름을 사용
 
+## Branch Naming
+**형식 : "유형/#이슈번호"**
 
 ## Commit Convention
-**형식 : "유형 : #이슈번호 제목"**
+**형식 : "유형 : 내용"**
 - `feat` 기능 추가, 삭제, 변경 (코드 수정 발생)
 - `design` UI 작업 및 이미지 추가
 - `fix` 버그를 고친 경우 (코드 수정 발생)
@@ -25,6 +27,8 @@
 
 설명이 필요한 경우 상세 설명에 작성
 
+## PR Convention
+**형식 : "유형 : #이슈번호 제목"**
 
 ## Issue Making 규칙
 **담당자, 진행상황, 종류 총 3가지 Label 설정**
