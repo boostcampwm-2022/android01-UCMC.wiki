@@ -74,6 +74,7 @@
   - PR 보내기 전, sandbox 브랜치를 사용하여 기능 테스트 및 conflict 확인
   - PR 템플릿에 맞춰서 작성
   - 팀원 3명을 Reviewer에 등록
+  - PR 등록 후 슬랙에 팀원들 @맨션 (시간대 상관 없음)
   - Development에 해당 PR의 이슈 연결
   - Approve 3개 받은 경우 merge
 
