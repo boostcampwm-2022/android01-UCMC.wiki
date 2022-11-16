@@ -25,6 +25,13 @@
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D">6주차</a></li>
   </ul>
 
+<!-- 🐞 : 버그 수정, 💡 : 새로운 사실, ✏ : 공부 정리(의논) -->
+<h2> 💣 험난한 개발기록일기 </h2>
+  <ul>
+    <li><a href=""> 🐞 동훈이가 알아본 네이버 지도의 현실 </a></li>
+  </ul>
+
+
 <h2> 👥 피어세션 자료 </h2>
   <ul>
     <li><a href="">2주차</a></li>
