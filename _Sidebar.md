@@ -26,7 +26,7 @@
   </ul>
 
 <!-- 🐞 : 버그 수정, 💡 : 새로운 사실, ✏ : 공부 정리(의논) -->
-<h2> 💣 험난한 개발기록일기 </h2>
+<h2> 💣 험난한 개발일지 </h2>
   <ul>
     <li><a href="https://boostcamp-gta.notion.site/2941dd355ea34aebb49493ea234768f7"> 🐞 동훈이가 알아본 네이버 지도의 현실 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/UseCase-88c00c38b0e143728735778a2a325b61"> ✏ 현지의 좌충우돌 유즈케이스 </a></li>
