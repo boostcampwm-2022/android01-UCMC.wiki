@@ -44,7 +44,7 @@
 <h2> 📽 발표 자료 </h2>
   <ul>
     <li><a href="https://docs.google.com/presentation/d/1ymA2NjwKZCQ-qQpznofn7QERcZEfX6sJrAboWDa6tcM/edit?usp=sharing">기획 발표</a></li>
-    <li><a href="">2주차 데모</a></li>
+    <li><a href="https://docs.google.com/presentation/d/1C_hUyFJsvqUCOLzoJNcjDuT-Ve8QfKBoVDk3WOJwIBs/edit#slide=id.g19633f63156_0_4">2주차 데모</a></li>
     <li><a href="">3주차 데모</a></li>
     <li><a href="">4주차 데모</a></li>
     <li><a href="">5주차 데모</a></li>
