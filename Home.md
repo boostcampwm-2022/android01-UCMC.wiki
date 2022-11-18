@@ -23,11 +23,11 @@
 
 ## [🖥 Github 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%96%A5-Github-%EA%B7%9C%EC%B9%99)
 
-### Commit Convention
-**형식 : "유형 : #이슈번호 제목"**
+## Commit Convention
+**형식 : `"유형: 내용"`**
 - `feat` 기능 추가, 삭제, 변경 (코드 수정 발생)
-- `fix` 버그를 고친 경우 (코드 수정 발생)
 - `design` UI 작업 및 이미지 추가
+- `fix` 버그를 고친 경우 (코드 수정 발생)
 - `build` 빌드 관련 파일 수정 (코드 수정 없음)
 - `refactor` 코드 리팩토링 (코드 수정 발생)
 - `style` 코드 형식, 정렬, 주석 등의 변경 (코드 수정 발생, 그러나 동작에 영향을 주지 않음)
@@ -43,9 +43,7 @@
 **담당자, 진행상황, 종류 총 3가지 Label 설정**
 
 - **PR 당사자**
-  - PR 템플릿에 맞춰서 작성
   - 팀원 3명을 Reviewer에 등록
-  - PR 등록 후 슬랙에 팀원들 @멘션 (시간대 상관 없음)
   - Development에 해당 PR의 이슈 연결
   - Approve 3개 받은 경우 merge
 
