@@ -23,7 +23,7 @@
 
 ## [🖥 Github 규칙](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%96%A5-Github-%EA%B7%9C%EC%B9%99)
 
-## Commit Convention
+### Commit Convention
 **형식 : `"유형: 내용"`**
 - `feat` 기능 추가, 삭제, 변경 (코드 수정 발생)
 - `design` UI 작업 및 이미지 추가
