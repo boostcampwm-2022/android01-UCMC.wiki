@@ -38,12 +38,20 @@
 - `chore` 패키지 배포 설정 변경, 자잘한 수정 등 (코드 수정 없음)
 
 ### Pull Request
-##### PR 당사자
-- PR 보내기 전, sandbox 브랜치를 사용하여 기능 테스트 및 conflict 확인
-- Approve 3개 받은 경우 merge
-##### PR 보낸 사람 외
-- 최소 2개 이상 코멘트 남기기
-- 이상 없을 시 Approve Label 추가
+**제목 : `"유형: #이슈번호 제목"`**
+
+**담당자, 진행상황, 종류 총 3가지 Label 설정**
+
+- **PR 당사자**
+  - PR 템플릿에 맞춰서 작성
+  - 팀원 3명을 Reviewer에 등록
+  - PR 등록 후 슬랙에 팀원들 @멘션 (시간대 상관 없음)
+  - Development에 해당 PR의 이슈 연결
+  - Approve 3개 받은 경우 merge
+
+- **PR 보낸 사람 외**
+  - 최소 2개 이상 코멘트 남기기
+  - 이상 없을 시 Approve Label 추가
 
 ## [⌨️ 코딩 컨벤션](https://github.com/boostcampwm-2022/android01-UCMC/wiki/%E2%8C%A8%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - push 전 의무적으로 ktlint 검사 시행
