@@ -9,10 +9,12 @@
 
 <h2> 📋 프로젝트 </h2>
   <ul>
+    <li><a href="https://boostcamp-gta.notion.site/GTA-dd109a534172414b91daa868a99cd8d2">📢 프로젝트 목표</a></li>
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">🛠 기술 스택</a></li>
     <li><a href="https://boostcamp-gta.notion.site/Use-Case-b109e202660143a1996feda52e7091f2">📑 Use Case 분석</a></li>
     <li><a href="https://docs.google.com/spreadsheets/d/16h-Oo3Jipf8RSQR4VXjbc8qd1tMKM3RKeElKmc8UgYA/edit#gid=1319941389">📑 BackLog</a></li>
     <li><a href="https://www.figma.com/file/RuJM6V8AaAXoSvWwX6FXRc/GTA?node-id=0%3A1">🎨 Layout Design</a></li>
+    <li><a href="https://boostcamp-gta.notion.site/Realtime-Database-Structure-9fc7ae769112423cab328361604c2485">🗃 Database Structure</a></li>
   </ul>
 
 <h2> 📝 회의록 & 회고록 </h2>
