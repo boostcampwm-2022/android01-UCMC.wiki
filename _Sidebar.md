@@ -37,12 +37,9 @@
   </ul>
 
 
-<h2> 👥 피어세션 자료 </h2>
+<h2> 👥 토론 자료 </h2>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">2주차</a></li>
-    <li><a href="">3주차</a></li>
-    <li><a href="">4주차</a></li>
-    <li><a href="">5주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">2주차 피어세션에서 일어난 토론 기록</a></li>
   </ul>
 
 <h2> 📽 발표 자료 </h2>
