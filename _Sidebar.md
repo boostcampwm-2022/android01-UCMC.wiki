@@ -27,13 +27,14 @@
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D">6주차</a></li>
   </ul>
 
-<!-- 🐞 : 버그 수정, 💡 : 새로운 사실, ✏ : 공부 정리(의논) -->
+<!-- 🐞 : 버그 수정, 💡 : 새로운 사실, ✏ : 공부 정리(의논), 😤 : 도전 -->
 <h2> 💣 험난한 개발일지 </h2>
   <ul>
     <li><a href="https://boostcamp-gta.notion.site/2941dd355ea34aebb49493ea234768f7"> 🐞 동훈이가 알아본 네이버 지도의 현실 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/UseCase-88c00c38b0e143728735778a2a325b61"> ✏ 현지의 좌충우돌 유즈케이스 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/callbackFlow-ed60a735a64a4340afa70b231e41a6d2"> ⚡ 민성이의 우당탕탕 callbackFlow 도입 </li>
     <li><a href="https://boostcamp-gta.notion.site/Bottom-Sheet-56c896a051e7468094bf08457b7f1270"> 💡 동훈이의 Bottom Sheet 정복기 </a></li>
+    <li><a href="https://boostcamp-gta.notion.site/FCM-3ea8619d7ad24d25bcc97f8c1afa7040"> 😤 주영이의 FCM 알림 도전!! </a></li>
   </ul>
 
 
