@@ -34,7 +34,7 @@
     <li><a href="https://boostcamp-gta.notion.site/UseCase-88c00c38b0e143728735778a2a325b61"> ✏ 현지의 좌충우돌 유즈케이스 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/callbackFlow-ed60a735a64a4340afa70b231e41a6d2"> ⚡ 민성이의 우당탕탕 callbackFlow 도입 </li>
     <li><a href="https://boostcamp-gta.notion.site/Bottom-Sheet-56c896a051e7468094bf08457b7f1270"> 💡 동훈이의 Bottom Sheet 정복기 </a></li>
-    <li><a href="https://boostcamp-gta.notion.site/FCM-3ea8619d7ad24d25bcc97f8c1afa7040"> 😤 주영이의 FCM 알림 도전!! </a></li>
+    <li><a href="https://boostcamp-gta.notion.site/FCM-3ea8619d7ad24d25bcc97f8c1afa7040"> ✏ 주영이의 FCM 알림 도전!! </a></li>
   </ul>
     <li><a href=""> 💡 현지의 Flow의 flatMap 동작 알아보기 </a></li>
   </ul>
