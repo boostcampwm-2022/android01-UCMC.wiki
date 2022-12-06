@@ -33,11 +33,11 @@
     <li><a href="https://boostcamp-gta.notion.site/2941dd355ea34aebb49493ea234768f7"> 🐞 동훈이가 알아본 네이버 지도의 현실 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/UseCase-88c00c38b0e143728735778a2a325b61"> ✏ 현지의 좌충우돌 유즈케이스 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/callbackFlow-ed60a735a64a4340afa70b231e41a6d2"> ⚡ 민성이의 우당탕탕 callbackFlow 도입 </li>
+    <li><a href="https://https://boostcamp-gta.notion.site/SharedFlow-EventFlow-25414a4e7601498ca29f2aee1132afaa"> ⚡ 민성이의 SharedFlow부터 EventFlow까지 </li>
     <li><a href="https://boostcamp-gta.notion.site/Bottom-Sheet-56c896a051e7468094bf08457b7f1270"> 💡 동훈이의 Bottom Sheet 정복기 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/FCM-3ea8619d7ad24d25bcc97f8c1afa7040"> ✏ 주영이의 FCM 알림 도전!! </a></li>
     <li><a href="https://boostcamp-gta.notion.site/Flow-flatMap-352de154d1ba494bb33df2776945bb68"> 💡 현지의 Flow의 flatMap 동작 알아보기 </a></li>
   </ul>
-
 
 <h2> 👥 토론 자료 </h2>
   <ul>
