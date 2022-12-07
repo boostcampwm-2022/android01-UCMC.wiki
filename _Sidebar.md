@@ -17,16 +17,6 @@
     <li><a href="https://boostcamp-gta.notion.site/Realtime-Database-Structure-9fc7ae769112423cab328361604c2485">🗃 Database Structure</a></li>
   </ul>
 
-<h2> 📝 회의록 & 회고록 </h2>
-  <ul>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D">1주차</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D">2주차</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D">3주차</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D">4주차</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D">5주차</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D">6주차</a></li>
-  </ul>
-
 <!-- 🐞 : 버그 수정, 💡 : 새로운 사실, ✏ : 공부 정리(의논), 😤 : 도전 -->
 <h2> 💣 험난한 개발일지 </h2>
   <ul>
@@ -38,6 +28,16 @@
     <li><a href="https://boostcamp-gta.notion.site/FCM-3ea8619d7ad24d25bcc97f8c1afa7040"> ✏ 주영이의 FCM 알림 도전!! </a></li>
     <li><a href="https://boostcamp-gta.notion.site/Flow-flatMap-352de154d1ba494bb33df2776945bb68"> 💡 현지의 Flow의 flatMap 동작 알아보기 </a></li>
     <li><a href="https://boostcamp-gta.notion.site/Firebase-Function-bce98c07eacf4fbe8ae5f3e3daca221c"> 💡 동훈이의 Firebase Function 체험기 </a></li>
+  </ul>
+
+<h2> 📝 회의록 & 회고록 </h2>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D">4주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D">5주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D">6주차</a></li>
   </ul>
 
 <h2> 👥 토론 자료 </h2>
