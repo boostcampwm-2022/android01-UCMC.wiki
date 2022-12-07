@@ -1,5 +1,5 @@
 ## Git Flow
-- `main` 개발이 완료된 기능을 유지 및 병합
+- `release` 주 단위로 개발이 완료된 기능을 병합, 릴리즈 하는 브랜치
 - `develop` main 브랜치에 새로운 기능을 추가하기 위한 브랜치
 - `feature` develop을 기능별로 나누어 개발하기 위한 브랜치
     - feature 브랜치 이름은 issue labeling된 이슈 번호를 따 작성
