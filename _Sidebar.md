@@ -51,6 +51,6 @@
     <li><a href="https://docs.google.com/presentation/d/1C_hUyFJsvqUCOLzoJNcjDuT-Ve8QfKBoVDk3WOJwIBs/edit?usp=sharing">2주차 데모</a></li>
     <li><a href="https://docs.google.com/presentation/d/1RsBSDWGxZ-DqFMb5wl1RxlVxS_bGcbA-lXEkBsVdAsM/edit?usp=sharing">3주차 데모</a></li>
     <li><a href="https://docs.google.com/presentation/d/1Gy_q0x5E9bjJBkoqQUcUMFBap9L7K8hCe9WiXqXA0wU/edit?usp=sharing">4주차 데모</a></li>
-    <li><a href="">5주차 데모</a></li>
+    <li><a href="https://docs.google.com/presentation/d/1lkvlORuf4PDaz7Goq-ThRsHxc546wOKfCW38myJYwVo/edit?usp=sharing">5주차 데모</a></li>
     <li><a href="">최종 발표</a></li>
   </ul>
