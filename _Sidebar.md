@@ -40,11 +40,6 @@
     <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D">6주차</a></li>
   </ul>
 
-<h2> 👥 토론 자료 </h2>
-  <ul>
-    <li><a href="https://github.com/boostcampwm-2022/android01-UCMC/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%ED%86%A0%EB%A1%A0-%EA%B8%B0%EB%A1%9D">2주차 피어세션에서 일어난 토론 기록</a></li>
-  </ul>
-
 <h2> 📽 발표 자료 </h2>
   <ul>
     <li><a href="https://docs.google.com/presentation/d/1ymA2NjwKZCQ-qQpznofn7QERcZEfX6sJrAboWDa6tcM/edit?usp=sharing">기획 발표</a></li>
