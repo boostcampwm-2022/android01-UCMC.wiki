@@ -48,4 +48,6 @@
     <li><a href="https://docs.google.com/presentation/d/1Gy_q0x5E9bjJBkoqQUcUMFBap9L7K8hCe9WiXqXA0wU/edit?usp=sharing">4주차 데모</a></li>
     <li><a href="https://docs.google.com/presentation/d/1lkvlORuf4PDaz7Goq-ThRsHxc546wOKfCW38myJYwVo/edit?usp=sharing">5주차 데모</a></li>
     <li><a href="https://docs.google.com/presentation/d/1Q7YtkUHzTDRx_FjpKCKO6nOanMFt14o-NftO5bK4Fw8/edit?usp=sharing">최종 발표</a></li>
+    <li><a href="https://drive.google.com/file/d/1bz1xHqa_i63fkM0JIjrBPMcduV5VVCa-/view?usp=share_link">시연 영상</a></li>
+    <li><a href="">발표 영상</a></li>
   </ul>
